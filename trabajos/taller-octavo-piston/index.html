@@ -9,9 +9,9 @@
     <meta name="theme-color" content="#1c1916" />
     <link rel="canonical" href="https://adri109.github.io/trabajos/taller-octavo-piston/" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <script type="module" crossorigin src="/assets/contact-BTwSdIIy.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/taller-BJTyr_oY.css">
-    <link rel="stylesheet" crossorigin href="/assets/latin-600-DdypvEEJ.css">
+    <script type="module" crossorigin src="/assets/contact-B75PSeI0.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/taller-DHvcc_YX.css">
+    <link rel="stylesheet" crossorigin href="/assets/demo-banner-C3bkes7f.css">
   </head>
   <body>
     <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -24,7 +24,10 @@
           <span class="brand-name">Taller Octavo Pistón</span>
           <span class="brand-meta">Mecánica general · Zaragoza</span>
         </a>
-        <a class="ghost" data-demo-contact="call" href="#cita">Pedir cita</a>
+        <div class="head-actions">
+          <a class="btn slim" data-demo-contact="call" href="#cita">Llamar</a>
+          <a class="btn slim ghost-btn" data-demo-contact="whatsapp" href="#cita">WhatsApp</a>
+        </div>
       </div>
     </header>
     <main id="contenido">
@@ -61,13 +64,10 @@
           <h2>Dónde estamos</h2>
           <p class="address">Calle Demostración, 14<br />50001 Zaragoza</p>
           <p class="note">Dirección inventada. El mapa es el centro de Zaragoza, no una puerta concreta.</p>
-          <iframe
-            class="map"
-            title="Mapa de Zaragoza"
-            loading="lazy"
-            referrerpolicy="no-referrer"
-            src="https://www.openstreetmap.org/export/embed.html?bbox=-0.905%2C41.640%2C-0.872%2C41.658&amp;layer=mapnik&amp;marker=41.6488%2C-0.8891"
-          ></iframe>
+          <div class="map-wrap">
+            <iframe class="map" title="Mapa de Zaragoza" loading="lazy" referrerpolicy="no-referrer" src="https://www.openstreetmap.org/export/embed.html?bbox=-0.905%2C41.640%2C-0.872%2C41.658&amp;layer=mapnik&amp;marker=41.6488%2C-0.8891"></iframe>
+            <p class="map-fallback">Calle Demostración, 14, Zaragoza. <a href="https://www.openstreetmap.org/search?query=Zaragoza%2C%20Espa%C3%B1a#map=13/41.6488/-0.8891" target="_blank" rel="noopener noreferrer">Abrir en mapa</a></p>
+          </div>
         </article>
       </section>
       <section class="section wrap" id="cita">
@@ -76,12 +76,41 @@
           <div data-demo-fields>
             <label>Nombre <input name="nombre" required autocomplete="name" /></label>
             <label>Teléfono <input name="telefono" required inputmode="tel" autocomplete="tel" /></label>
-            <label>Día <input name="dia" type="date" required /></label>
+            <label>Día
+              <select name="dia" required>
+                <option value="">Elige un día</option>
+                <option>Lunes</option>
+                <option>Martes</option>
+                <option>Miércoles</option>
+                <option>Jueves</option>
+                <option>Viernes</option>
+                <option>Sábado</option>
+              </select>
+            </label>
+            <label>Hora
+              <select name="hora" required>
+                <option value="">Elige una hora</option>
+                <option>09:00</option>
+                <option>10:00</option>
+                <option>11:30</option>
+                <option>16:00</option>
+                <option>17:30</option>
+                <option>18:30</option>
+              </select>
+            </label>
             <label>Qué le pasa al coche <textarea name="nota" rows="3" required></textarea></label>
             <button class="btn" type="submit">Enviar la petición</button>
           </div>
           <p class="ok" data-demo-ok hidden>Esto es una demostración: la cita no se envía a ningún taller.</p>
         </form>
+      </section>
+      <section class="section wrap">
+        <h2>El taller</h2>
+        <div class="gallery">
+          <figure><img src="/fotos/taller-llave.jpg" alt="Mecánico con una llave, foto de ambientación" /><figcaption>En el motor</figcaption></figure>
+          <figure><img class="crop" src="/fotos/taller-llave.jpg" alt="Detalle del trabajo en el motor, foto de ambientación" /><figcaption>Detalle</figcaption></figure>
+        </div>
+        <p class="note">Fotos de ambientación, no son de un local real.</p>
       </section>
       <section class="section wrap">
         <h2>Opiniones de Google</h2>
