@@ -1,9 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-  <rect width="1200" height="630" fill="#0b1220"/>
-  <text x="80" y="170" fill="#a5b4fc" font-family="Noto Sans, sans-serif" font-size="26" font-weight="700">ADRIÁN PÉREZ · WEBS</text>
-  <text x="80" y="280" fill="#ffffff" font-family="Noto Sans, sans-serif" font-size="58" font-weight="800">Diseño web para bares,</text>
-  <text x="80" y="355" fill="#ffffff" font-family="Noto Sans, sans-serif" font-size="58" font-weight="800">talleres y peluquerías</text>
-  <text x="80" y="450" fill="#d5deea" font-family="Noto Sans, sans-serif" font-size="28">Presupuesto cerrado desde 300 €</text>
-  <rect x="80" y="510" width="420" height="62" rx="14" fill="#4f46e5"/>
-  <text x="290" y="550" fill="#ffffff" font-family="Noto Sans, sans-serif" font-size="24" font-weight="700" text-anchor="middle">Solicite su maqueta gratuita</text>
+  <rect width="1200" height="630" fill="#0B1220"/>
+  <circle cx="1040" cy="80" r="220" fill="#4F46E5" opacity="0.35"/>
+  <rect x="80" y="150" width="72" height="72" rx="18" fill="#4F46E5"/>
+  <path fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M98 168h36M98 168v36M98 204h36"/>
+  <path fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" d="M98 186h9c4.5 0 5-5.4 9.2-5.4 4.2 0 4.8 5.4 9.2 5.4H134"/>
+  <text x="172" y="198" fill="#ffffff" font-family="Inter, Noto Sans, sans-serif" font-size="40" font-weight="650">Ebro Digital</text>
+  <text x="80" y="330" fill="#ffffff" font-family="Inter, Noto Sans, sans-serif" font-size="54" font-weight="700">Diseño web y automatizaciones</text>
+  <text x="80" y="400" fill="#ffffff" font-family="Inter, Noto Sans, sans-serif" font-size="54" font-weight="700">para negocios de Zaragoza</text>
+  <text x="80" y="470" fill="#C9D2E3" font-family="Inter, Noto Sans, sans-serif" font-size="28">Presupuesto cerrado desde 300 €</text>
+  <rect x="80" y="510" width="430" height="62" rx="14" fill="#4F46E5"/>
+  <text x="295" y="550" fill="#ffffff" font-family="Inter, Noto Sans, sans-serif" font-size="24" font-weight="650" text-anchor="middle">Solicite su maqueta gratuita</text>
 </svg>
