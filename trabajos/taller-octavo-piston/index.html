@@ -3,189 +3,101 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Taller Octavo Pistón (demostración) · Zaragoza</title>
-    <meta
-      name="description"
-      content="Proyecto de demostración. Taller Octavo Pistón es un negocio inventado. Web de ejemplo hecha por Adrián Pérez."
-    />
+    <title>Taller Octavo Pistón · Zaragoza</title>
+    <meta name="description" content="Web de ejemplo de un taller mecánico en Zaragoza. Negocio inventado, hecha por Adrián Pérez." />
     <meta name="robots" content="noindex, nofollow" />
-    <meta name="theme-color" content="#10130e" />
+    <meta name="theme-color" content="#1c1916" />
     <link rel="canonical" href="https://adri109.github.io/trabajos/taller-octavo-piston/" />
-    <meta property="og:type" content="website" />
-    <meta property="og:locale" content="es_ES" />
-    <meta property="og:title" content="Taller Octavo Pistón · proyecto de demostración" />
-    <meta property="og:description" content="Negocio inventado. Ejemplo de web para un taller mecánico de Zaragoza." />
-    <meta property="og:url" content="https://adri109.github.io/trabajos/taller-octavo-piston/" />
-    <meta property="og:image" content="https://adri109.github.io/og.png" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <script type="module" crossorigin src="/assets/contact-BlV4sgtU.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/taller-l-HoBj4e.css">
+    <script type="module" crossorigin src="/assets/contact-BTwSdIIy.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/taller-BJTyr_oY.css">
     <link rel="stylesheet" crossorigin href="/assets/latin-600-DdypvEEJ.css">
   </head>
   <body>
     <a class="skip" href="#contenido">Saltar al contenido</a>
-    <p class="banner">
-      Proyecto de demostración. Este taller es inventado y no existe.
-      <a href="/">Volver a Adrián Pérez</a>
+    <p class="demo-bar">
+      <a href="/">Web de ejemplo creada por Adrián Pérez · Pide la tuya</a>
     </p>
-    <header>
-      <div class="wrap top">
+    <header class="top">
+      <div class="wrap top-row">
         <a class="brand" href="#contenido">
           <span class="brand-name">Taller Octavo Pistón</span>
           <span class="brand-meta">Mecánica general · Zaragoza</span>
         </a>
-        <a class="back" href="/">Web de Adrián Pérez</a>
+        <a class="ghost" data-demo-contact="call" href="#cita">Pedir cita</a>
       </div>
     </header>
     <main id="contenido">
       <section class="hero">
-        <div class="wrap hero-grid">
-          <div>
-            <p class="kicker">Taller de barrio</p>
-            <h1>Mecánica clara, sin rodeos</h1>
-            <p class="lede">
-              Revisión, aceite, frenos y puesta a punto para la ITV. Te decimos qué hay que hacer y cuánto cuesta antes de tocar el coche.
-            </p>
+        <img src="/fotos/taller-llave.jpg" alt="Manos de un mecánico trabajando en un motor" width="1400" height="1050" />
+        <div class="hero-copy wrap">
+          <p class="kicker">Taller de barrio</p>
+          <h1>Mecánica clara, sin rodeos</h1>
+          <p>Revisión, aceite, frenos y puesta a punto para la ITV. Te decimos el precio de salida antes de tocar el coche.</p>
+        </div>
+      </section>
+      <section class="section wrap" id="servicios">
+        <h2>Qué hacemos</h2>
+        <ul class="jobs">
+          <li><span>Revisión general</span><strong>desde 40&nbsp;€</strong><small>Un vistazo al coche y lo que conviene hacer ahora.</small></li>
+          <li><span>Aceite y filtros</span><strong>desde 55&nbsp;€</strong><small>Te decimos la medida antes de pedirlo.</small></li>
+          <li><span>Frenos</span><strong>desde 90&nbsp;€</strong><small>Pastillas y discos, por eje.</small></li>
+          <li><span>Neumáticos</span><strong>según medida</strong><small>Montaje y equilibrado.</small></li>
+          <li><span>Puesta a punto para la ITV</span><strong>desde 35&nbsp;€</strong><small>Luces, frenos y lo que suele tumbar.</small></li>
+          <li><span>Diagnosis</span><strong>desde 30&nbsp;€</strong><small>El código, explicado en cristiano.</small></li>
+        </ul>
+        <p class="note">Precios de ejemplo para esta demostración.</p>
+      </section>
+      <section class="section wrap split">
+        <article>
+          <h2>Horario</h2>
+          <ul class="hours">
+            <li><span>Lunes a viernes</span><strong>8:30–14:00 y 16:00–19:00</strong></li>
+            <li><span>Sábados</span><strong>9:00–13:30</strong></li>
+            <li><span>Domingos</span><strong>Cerrado</strong></li>
+          </ul>
+        </article>
+        <article id="donde">
+          <h2>Dónde estamos</h2>
+          <p class="address">Calle Demostración, 14<br />50001 Zaragoza</p>
+          <p class="note">Dirección inventada. El mapa es el centro de Zaragoza, no una puerta concreta.</p>
+          <iframe
+            class="map"
+            title="Mapa de Zaragoza"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-0.905%2C41.640%2C-0.872%2C41.658&amp;layer=mapnik&amp;marker=41.6488%2C-0.8891"
+          ></iframe>
+        </article>
+      </section>
+      <section class="section wrap" id="cita">
+        <h2>Pedir cita</h2>
+        <form class="form" data-demo-form>
+          <div data-demo-fields>
+            <label>Nombre <input name="nombre" required autocomplete="name" /></label>
+            <label>Teléfono <input name="telefono" required inputmode="tel" autocomplete="tel" /></label>
+            <label>Día <input name="dia" type="date" required /></label>
+            <label>Qué le pasa al coche <textarea name="nota" rows="3" required></textarea></label>
+            <button class="btn" type="submit">Enviar la petición</button>
           </div>
-          <aside class="panel">
-            <p class="order"><span>Orden de trabajo</span> <strong>DEMO-00</strong></p>
-            <p>Presupuesto hablado antes de empezar. Si no compensa, te lo decimos.</p>
-            <div class="actions">
-              <button class="btn" type="button" data-demo-action="call">Llamar</button>
-              <a
-                class="btn btn-ghost"
-                href="https://www.openstreetmap.org/search?query=Zaragoza%2C%20Espa%C3%B1a#map=13/41.6488/-0.8891"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Cómo llegar</a
-              >
-            </div>
-          </aside>
-        </div>
+          <p class="ok" data-demo-ok hidden>Esto es una demostración: la cita no se envía a ningún taller.</p>
+        </form>
       </section>
-
-      <section class="section" id="servicios" aria-labelledby="titulo-servicios">
-        <div class="wrap">
-          <h2 id="titulo-servicios">Qué hacemos</h2>
-          <ol class="jobs">
-            <li>
-              <span class="job-code">01</span>
-              <span class="job-name">Revisión general</span>
-              <span class="job-text">Un vistazo al coche y lo que conviene hacer ahora, y lo que puede esperar.</span>
-              <span class="job-price">desde 40&nbsp;€</span>
-            </li>
-            <li>
-              <span class="job-code">02</span>
-              <span class="job-name">Aceite y filtros</span>
-              <span class="job-text">Cambio de aceite y filtro. Te decimos la medida antes de pedirlo.</span>
-              <span class="job-price">desde 55&nbsp;€</span>
-            </li>
-            <li>
-              <span class="job-code">03</span>
-              <span class="job-name">Frenos</span>
-              <span class="job-text">Pastillas, discos y líquido. Por eje, según el coche.</span>
-              <span class="job-price">desde 90&nbsp;€</span>
-            </li>
-            <li>
-              <span class="job-code">04</span>
-              <span class="job-name">Neumáticos</span>
-              <span class="job-text">Montaje y equilibrado. El precio depende de la medida.</span>
-              <span class="job-price">según medida</span>
-            </li>
-            <li>
-              <span class="job-code">05</span>
-              <span class="job-name">Puesta a punto para la ITV</span>
-              <span class="job-text">Luces, frenos, emisiones y lo que suele tumbar en la inspección.</span>
-              <span class="job-price">desde 35&nbsp;€</span>
-            </li>
-            <li>
-              <span class="job-code">06</span>
-              <span class="job-name">Diagnosis</span>
-              <span class="job-text">Lectura de averías y una explicación en cristiano, no solo el código.</span>
-              <span class="job-price">desde 30&nbsp;€</span>
-            </li>
-          </ol>
-          <p class="sample">Precios de muestra. No son una tarifa real.</p>
-        </div>
-      </section>
-
-      <section class="section" id="horario">
-        <div class="wrap split">
-          <article class="panel">
-            <h2>Horario</h2>
-            <ul class="hours">
-              <li><span>Lunes a viernes</span><span>8:30–14:00 y 16:00–19:00</span></li>
-              <li><span>Sábados</span><span>9:00–13:30</span></li>
-              <li><span>Domingos</span><span>Cerrado</span></li>
-            </ul>
-          </article>
-          <article class="panel" id="donde">
-            <h2>Dónde estamos</h2>
-            <p class="address">
-              Calle Demostración, 14<br />
-              50001 Zaragoza
-              <small>Dirección inventada. Este taller no existe.</small>
-            </p>
-            <div class="actions">
-              <button class="btn" type="button" data-demo-action="call">Llamar al taller</button>
-              <a
-                class="btn btn-ghost"
-                href="https://www.openstreetmap.org/search?query=Zaragoza%2C%20Espa%C3%B1a#map=13/41.6488/-0.8891"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Cómo llegar</a
-              >
-            </div>
-            <p class="sample">El mapa abre Zaragoza, no una puerta concreta.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section" id="opiniones" aria-labelledby="titulo-opiniones">
-        <div class="wrap">
-          <h2 id="titulo-opiniones">Opiniones</h2>
-          <p class="sample">Textos de muestra. No son reseñas reales.</p>
-          <div class="reviews">
-            <figure class="review">
-              <p>«Me explicaron el arreglo antes de meter mano y el coche quedó bien. Opinión de ejemplo.»</p>
-              <footer>
-                <span class="stamp">Muestra</span>
-                <span>Luis M. · cliente de muestra</span>
-              </footer>
-            </figure>
-            <figure class="review">
-              <p>«Fui por los frenos y me dieron fecha clara. No es una reseña real.»</p>
-              <footer>
-                <span class="stamp">Muestra</span>
-                <span>Ana R. · cliente de muestra</span>
-              </footer>
-            </figure>
-            <figure class="review">
-              <p>«Trato normal y de barrio, que es lo que buscaba. Texto inventado para esta demostración.»</p>
-              <footer>
-                <span class="stamp">Muestra</span>
-                <span>Pablo S. · cliente de muestra</span>
-              </footer>
-            </figure>
-          </div>
+      <section class="section wrap">
+        <h2>Opiniones de Google</h2>
+        <div class="google">
+          <p>Aquí se mostrarían las reseñas reales del negocio en Google.</p>
+          <p>En esta demostración no hay opiniones inventadas.</p>
         </div>
       </section>
     </main>
-    <footer class="site-footer">
-      <div class="wrap">
-        <p>Taller Octavo Pistón · proyecto de demostración</p>
-        <p><a href="/">Hecho como ejemplo por Adrián Pérez</a> · <a href="/aviso-legal/">Aviso legal</a></p>
-      </div>
+    <footer class="site-footer wrap">
+      <p>Taller Octavo Pistón · web de ejemplo</p>
+      <p>Foto de ambientación: <a href="https://unsplash.com/photos/1619642751034-765dfdf7c58e">Unsplash</a></p>
     </footer>
     <div class="callbar">
-      <button class="btn" type="button" data-demo-action="call">Llamar</button>
-      <a
-        class="btn btn-ghost"
-        href="https://www.openstreetmap.org/search?query=Zaragoza%2C%20Espa%C3%B1a#map=13/41.6488/-0.8891"
-        target="_blank"
-        rel="noopener noreferrer"
-        >Cómo llegar</a
-      >
+      <a class="btn" data-demo-contact="call" href="#cita">Llamar</a>
+      <a class="btn btn-ghost" data-demo-contact="whatsapp" href="#cita">WhatsApp</a>
     </div>
     <dialog class="sheet" data-demo-dialog aria-labelledby="demo-dialog-text">
       <p id="demo-dialog-text" data-demo-dialog-text></p>
