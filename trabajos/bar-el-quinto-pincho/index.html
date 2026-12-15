@@ -3,160 +3,243 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Bar El Quinto Pincho · Zaragoza</title>
-    <meta name="description" content="Web de ejemplo de un bar de tapas en Zaragoza. Negocio inventado, hecha por Adrián Pérez." />
+    <title>La Octava Tapa · Bar de tapas en Zaragoza</title>
+    <meta name="description" content="Web de ejemplo de un bar de tapas en Zaragoza: carta con alérgenos, plato del día y reserva de mesa. Negocio ficticio, diseñada por Adrián Pérez." />
     <meta name="robots" content="noindex, nofollow" />
-    <meta name="theme-color" content="#541525" />
+    <meta name="theme-color" content="#2a1812" />
     <link rel="canonical" href="https://adri109.github.io/trabajos/bar-el-quinto-pincho/" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <script type="module" crossorigin src="/assets/contact-FVvVnAXS.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/tasca-CCyMyPDo.css">
-    <link rel="stylesheet" crossorigin href="/assets/demo-banner-CB2n32-x.css">
+    <script type="module" crossorigin src="/assets/demo-ui-uCIRWs7t.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/demo-ui-CB2n32-x.css">
+    <link rel="stylesheet" crossorigin href="/assets/tasca-BGoSrcdQ.css">
   </head>
   <body>
     <a class="skip" href="#contenido">Saltar al contenido</a>
-    <p class="demo-bar">
-      <a href="/">Web de ejemplo diseñada por Adrián Pérez · Solicite la suya</a>
-    </p>
-    <header class="mast">
-      <div class="wrap top">
-        <a class="brand" href="#contenido">
-          <span class="brand-kicker">Bar de tapas · Zaragoza</span>
-          <span class="brand-name">El Quinto Pincho</span>
-        </a>
-        <div class="head-actions">
-          <a class="btn slim" data-demo-contact="call" href="#reservas">Llamar</a>
-          <a class="btn slim btn-wa" data-demo-contact="whatsapp" href="#reservas">WhatsApp</a>
+    <div class="sticky-stack">
+      <p class="demo-bar"><a href="/">Web de ejemplo diseñada por Adrián Pérez · Solicite la suya</a></p>
+      <header class="top">
+        <div class="wrap top-row">
+          <a class="brand" href="#contenido">
+            <svg class="mark" viewBox="0 0 40 40" aria-hidden="true">
+              <circle cx="20" cy="20" r="20" fill="#9a3412" />
+              <text x="20" y="26" text-anchor="middle" fill="#fffaf3" font-family="Georgia, serif" font-size="18" font-style="italic">8</text>
+            </svg>
+            <span>
+              <span class="brand-name">La Octava Tapa</span>
+              <span class="brand-meta">Tapas · Zaragoza</span>
+            </span>
+          </a>
+          <nav id="menu-nav" class="nav" data-nav aria-label="Secciones">
+            <a href="#carta">Carta</a>
+            <a href="#hoy">Hoy</a>
+            <a href="#local">El local</a>
+            <a href="#reserva">Reservar</a>
+          </nav>
+          <div class="head-actions">
+            <a class="btn slim btn-ink" href="#carta">Ver la carta</a>
+            <a class="btn slim" href="#reserva">Reservar mesa</a>
+          </div>
+          <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="menu-nav">
+            <span class="nav-toggle-bars" aria-hidden="true"></span>
+            <span class="sr-only">Abrir menú</span>
+          </button>
         </div>
-      </div>
-      <div class="hero wrap" id="contenido">
-        <h1>Tapas, raciones y menú del día</h1>
-        <p>Cocina de siempre para comer o picar. Si desea mesa, puede reservarla a continuación.</p>
-      </div>
-    </header>
-    <section class="photo-hero">
-      <img src="/fotos/bar-paella.webp" alt="Paella servida en una sartén, foto de ambientación" width="1800" height="1200" />
-    </section>
+      </header>
+    </div>
 
-    <main>
-      <section class="section wrap" id="menu">
-        <h2>Para picar y comer</h2>
-        <div class="layout">
-          <article class="board">
-            <h3>Menú del día</h3>
-            <p class="board-price">13,50&nbsp;€</p>
-            <p>De lunes a viernes, de 13:30 a 16:00. Bebida, pan y postre incluidos.</p>
-            <ul>
-              <li><strong>Primero</strong> Lentejas estofadas o ensalada mixta</li>
-              <li><strong>Segundo</strong> Lomo a la plancha o merluza rebozada</li>
-              <li><strong>Postre</strong> Flan, fruta o arroz con leche</li>
-            </ul>
-            <p class="sample">Platos y precio de ejemplo.</p>
+    <main id="contenido">
+      <section class="hero">
+        <img src="/fotos/bar-paella.webp" alt="Paella servida en una sartén, fotografía de ambientación" width="1600" height="1067" fetchpriority="high" decoding="async" />
+        <div class="hero-copy wrap">
+          <p class="kicker">Bar de tapas · Zaragoza</p>
+          <h1>La mesa, cuando el hambre aprieta</h1>
+          <p class="lede">Tapas de mercado, raciones para compartir y menú del día entre semana. Si desea mesa, puede reservarla aquí.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#reserva">Reservar mesa</a>
+            <a class="btn btn-ghost" href="#carta">Ver la carta</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="today" id="hoy">
+        <div class="wrap today-grid">
+          <div>
+            <p class="kicker">Plato del día</p>
+            <h2>Ternasco al horno con patata panadera</h2>
+            <p>Sale a mediodía, hasta acabar. Pan y ensalada de la casa.</p>
+          </div>
+          <p class="price-pill">16,50&nbsp;€</p>
+        </div>
+      </section>
+
+      <section class="section wrap" id="carta">
+        <div class="section-head" data-reveal>
+          <h2>La carta</h2>
+          <p>Precios de ejemplo para un bar de Zaragoza. Los alérgenos figuran junto a cada plato.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filtrar la carta">
+          <button type="button" data-filter="todas" aria-pressed="true">Todo</button>
+          <button type="button" data-filter="tapas" aria-pressed="false">Tapas</button>
+          <button type="button" data-filter="raciones" aria-pressed="false">Raciones</button>
+          <button type="button" data-filter="dia" aria-pressed="false">Menú del día</button>
+          <button type="button" data-filter="dulce" aria-pressed="false">Dulce</button>
+          <button type="button" data-filter="barra" aria-pressed="false">Barra</button>
+        </div>
+
+        <div data-cat="tapas">
+          <h2>Tapas</h2>
+          <article class="dish"><div><h3>Croqueta de ternasco <span class="tags"><abbr title="Gluten">GL</abbr><abbr title="Lácteos">LA</abbr><abbr title="Huevo">HU</abbr></span></h3><p>Cuatro unidades, bechamel de ternasco.</p></div><strong>9,50&nbsp;€</strong></article>
+          <article class="dish"><div><h3>Patatas bravas <span class="tags"><abbr title="Sulfitos">SU</abbr></span></h3><p>Salsa brava y alioli suave.</p></div><strong>6,50&nbsp;€</strong></article>
+          <article class="dish"><div><h3>Ensaladilla <span class="tags"><abbr title="Huevo">HU</abbr><abbr title="Pescado">PE</abbr></span></h3><p>Bonito, patata y aceituna.</p></div><strong>7,00&nbsp;€</strong></article>
+        </div>
+        <div data-cat="raciones">
+          <h2>Raciones</h2>
+          <article class="dish"><div><h3>Huevos rotos con longaniza <span class="tags"><abbr title="Huevo">HU</abbr></span></h3><p>Para compartir, con patata paja.</p></div><strong>12,50&nbsp;€</strong></article>
+          <article class="dish"><div><h3>Ensalada de tomate y bonito <span class="tags"><abbr title="Pescado">PE</abbr></span></h3><p>Tomate de temporada, cebolla y aceite.</p></div><strong>11,00&nbsp;€</strong></article>
+          <article class="dish"><div><h3>Arroz del día <span class="tags"><abbr title="Marisco">MA</abbr><abbr title="Pescado">PE</abbr></span></h3><p>Según mercado. Mínimo dos personas.</p></div><strong>15,00&nbsp;€</strong></article>
+        </div>
+        <div data-cat="dia">
+          <h2>Menú del día</h2>
+          <article class="day-card">
+            <p>De lunes a viernes, mediodía. Pan, bebida y postre incluidos.</p>
+            <ol>
+              <li>Primero: lentejas estofadas o ensalada de la casa.</li>
+              <li>Segundo: merluza en salsa verde o lomo a la plancha.</li>
+              <li>Postre: flan o fruta.</li>
+            </ol>
+            <p><strong>14,50&nbsp;€</strong></p>
           </article>
-          <div class="carta">
-            <section>
-              <h3>Para picar</h3>
-              <div class="dish"><span>Pan con tomate</span><span class="tags"><i>gluten</i></span><b>4&nbsp;€</b></div>
-              <div class="dish"><span>Ensaladilla rusa</span><span class="tags"><i>huevo</i><i>pescado</i></span><b>6,50&nbsp;€</b></div>
-              <div class="dish"><span>Croquetas de jamón</span><span class="tags"><i>gluten</i><i>lácteos</i></span><b>8&nbsp;€</b></div>
-              <div class="dish"><span>Patatas bravas</span><span class="tags"></span><b>7&nbsp;€</b></div>
-            </section>
-            <section>
-              <h3>De la casa</h3>
-              <div class="dish"><span>Tortilla de patata</span><span class="tags"><i>huevo</i></span><b>9&nbsp;€</b></div>
-              <div class="dish"><span>Calamares a la andaluza</span><span class="tags"><i>gluten</i><i>molusco</i></span><b>10&nbsp;€</b></div>
-              <div class="dish"><span>Secreto ibérico</span><span class="tags"></span><b>14&nbsp;€</b></div>
-              <div class="dish"><span>Tabla de ibéricos</span><span class="tags"></span><b>16&nbsp;€</b></div>
-            </section>
-            <section>
-              <h3>Para beber</h3>
-              <div class="dish"><span>Caña</span><span class="tags"><i>gluten</i></span><b>2&nbsp;€</b></div>
-              <div class="dish"><span>Vino de la casa</span><span class="tags"><i>sulfitos</i></span><b>2,50&nbsp;€</b></div>
-              <div class="dish"><span>Vermú</span><span class="tags"><i>sulfitos</i></span><b>3&nbsp;€</b></div>
-              <div class="dish"><span>Refresco</span><span class="tags"></span><b>2,20&nbsp;€</b></div>
-              <div class="dish"><span>Agua</span><span class="tags"></span><b>1,50&nbsp;€</b></div>
-            </section>
-            <p class="sample">Carta de ejemplo. Los iconos son los alérgenos de cada plato de muestra, no un consejo médico.</p>
+        </div>
+        <div data-cat="dulce">
+          <h2>Dulce</h2>
+          <article class="dish"><div><h3>Flan de huevo <span class="tags"><abbr title="Huevo">HU</abbr><abbr title="Lácteos">LA</abbr></span></h3><p>Hecho en casa, con caramelo.</p></div><strong>4,50&nbsp;€</strong></article>
+          <article class="dish"><div><h3>Tarta de queso <span class="tags"><abbr title="Gluten">GL</abbr><abbr title="Lácteos">LA</abbr><abbr title="Huevo">HU</abbr></span></h3><p>Porción individual.</p></div><strong>5,50&nbsp;€</strong></article>
+        </div>
+        <div data-cat="barra">
+          <h2>En la barra</h2>
+          <article class="dish"><div><h3>Caña</h3><p>Cerveza de grifo.</p></div><strong>2,20&nbsp;€</strong></article>
+          <article class="dish"><div><h3>Copa de Cariñena <span class="tags"><abbr title="Sulfitos">SU</abbr></span></h3><p>Tinto joven o blanco, según el día.</p></div><strong>3,00&nbsp;€</strong></article>
+          <article class="dish"><div><h3>Refresco o agua</h3><p>Botella de 33&nbsp;cl o jarra de agua.</p></div><strong>2,00&nbsp;€</strong></article>
+        </div>
+        <p class="legend"><span>GL gluten</span><span>LA lácteos</span><span>HU huevo</span><span>PE pescado</span><span>MA marisco</span><span>SU sulfitos</span></p>
+        <p class="note">Carta de ejemplo. Consulte siempre los alérgenos en el local.</p>
+      </section>
+
+      <section class="section wrap" id="local">
+        <div class="section-head" data-reveal>
+          <h2>El local</h2>
+          <p>Fotografías de archivo. No corresponden a un bar de Zaragoza.</p>
+        </div>
+        <div class="gallery">
+          <figure data-reveal><img src="/fotos/bar-racion.webp" alt="Ración de carne a la brasa" width="1400" height="933" loading="lazy" decoding="async" /><figcaption>Brasa</figcaption></figure>
+          <figure data-reveal><img src="/fotos/bar-plato.webp" alt="Tres platos para compartir sobre una mesa de madera" width="1200" height="800" loading="lazy" decoding="async" /><figcaption>Para compartir</figcaption></figure>
+          <figure data-reveal><img src="/fotos/bar-copa.webp" alt="Copa servida en la barra" width="1400" height="935" loading="lazy" decoding="async" /><figcaption>En la barra</figcaption></figure>
+          <figure data-reveal><img src="/fotos/bar-mesa.webp" alt="Mesa puesta en un comedor" width="1400" height="933" loading="lazy" decoding="async" /><figcaption>La mesa</figcaption></figure>
+          <figure data-reveal><img src="/fotos/bar-cocina.webp" alt="Manos de un cocinero cortando verdura" width="900" height="1350" loading="lazy" decoding="async" /><figcaption>Cocina</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="section wrap book-grid" id="reserva">
+        <div data-reveal>
+          <h2>Reservar mesa</h2>
+          <p class="note">Indique día, hora y comensales. En esta demostración la reserva no se envía.</p>
+          <form class="form" data-demo-form>
+            <div data-demo-fields>
+              <label>Nombre <input name="nombre" required autocomplete="name" /></label>
+              <label>Teléfono <input name="telefono" required inputmode="tel" autocomplete="tel" /></label>
+              <label>Comensales
+                <select name="comensales" required>
+                  <option value="">Seleccione</option>
+                  <option>2</option><option>3</option><option>4</option><option>5</option><option>6</option>
+                </select>
+              </label>
+              <label>Día
+                <select name="dia" required>
+                  <option value="">Seleccione</option>
+                  <option>Martes</option><option>Miércoles</option><option>Jueves</option>
+                  <option>Viernes</option><option>Sábado</option><option>Domingo</option>
+                </select>
+              </label>
+              <label>Hora
+                <select name="hora" required>
+                  <option value="">Seleccione</option>
+                  <option>13:30</option><option>14:00</option><option>14:30</option>
+                  <option>21:00</option><option>21:30</option><option>22:00</option>
+                </select>
+              </label>
+              <label>Nota <textarea name="nota" rows="3" placeholder="Trona, alergia, celebración"></textarea></label>
+              <button class="btn" type="submit">Solicitar la mesa</button>
+            </div>
+            <p class="ok" data-demo-ok hidden>Reserva de ejemplo anotada en esta página. No se ha enviado a ningún establecimiento.</p>
+          </form>
+        </div>
+        <div data-reveal>
+          <h2>Horario</h2>
+          <ul class="hours">
+            <li><span>Martes a viernes</span><strong>12:30–16:30 y 20:00–23:30</strong></li>
+            <li><span>Sábados</span><strong>13:00–16:30 y 20:30–00:00</strong></li>
+            <li><span>Domingos</span><strong>13:00–16:30</strong></li>
+            <li><span>Lunes</span><strong>Cerrado</strong></li>
+          </ul>
+          <h2 id="donde" style="margin-top: 1.6rem">Dónde estamos</h2>
+          <p class="address">Calle de Sobrarbe, 21<br />50015 Zaragoza</p>
+          <p class="note">Dirección de ejemplo. El mapa muestra el centro de Zaragoza, no una puerta concreta.</p>
+          <div class="map-wrap">
+            <iframe class="map" title="Mapa de Zaragoza" loading="lazy" referrerpolicy="no-referrer" src="https://www.openstreetmap.org/export/embed.html?bbox=-0.905%2C41.640%2C-0.872%2C41.658&amp;layer=mapnik&amp;marker=41.656%2C-0.877"></iframe>
+            <p class="map-fallback">Calle de Sobrarbe, 21, Zaragoza. <a href="https://www.openstreetmap.org/search?query=Zaragoza%2C%20Espa%C3%B1a#map=13/41.6488/-0.8891" target="_blank" rel="noopener noreferrer">Abrir el mapa</a></p>
           </div>
         </div>
       </section>
 
       <section class="section wrap">
-        <h2>El local</h2>
-        <div class="gallery">
-          <figure><img src="/fotos/bar-paella.webp" alt="Paella, foto de ambientación" /><figcaption>Arroz</figcaption></figure>
-          <figure><img src="/fotos/bar-racion.webp" alt="Ración de carne a la brasa, foto de ambientación" /><figcaption>Brasa</figcaption></figure>
-          <figure><img src="/fotos/bar-mesa.webp" alt="Mesa puesta en un comedor, foto de ambientación" /><figcaption>Mesa</figcaption></figure>
+        <h2 data-reveal>Preguntas frecuentes</h2>
+        <div class="faq" data-reveal>
+          <details>
+            <summary>¿Hace falta reservar?</summary>
+            <p>Entre semana suele haber mesa. Viernes y sábado por la noche conviene reservar.</p>
+          </details>
+          <details>
+            <summary>¿El menú del día incluye bebida?</summary>
+            <p>Sí: pan, bebida y postre. El plato del día se cobra aparte.</p>
+          </details>
+          <details>
+            <summary>¿Puedo consultar alérgenos?</summary>
+            <p>La carta de ejemplo los marca. En un local real se confirman en cocina antes de pedir.</p>
+          </details>
+          <details>
+            <summary>¿La reserva queda confirmada?</summary>
+            <p>En esta demostración, no. El formulario solo muestra la confirmación en la propia página.</p>
+          </details>
         </div>
-        <p class="sample">Fotos de ambientación para la demostración, no son de un local real. Los créditos están al pie.</p>
-      </section>
-
-      <section class="section wrap split" id="horario">
-        <article class="panel">
-          <h2>Horario</h2>
-          <ul class="hours">
-            <li><span>Lunes</span><strong>Cerrado</strong></li>
-            <li><span>Martes a jueves</span><strong>12:30–16:00 y 20:00–23:30</strong></li>
-            <li><span>Viernes y sábado</span><strong>12:30–16:30 y 20:00–00:00</strong></li>
-            <li><span>Domingo</span><strong>12:30–16:30</strong></li>
-          </ul>
-        </article>
-        <article class="panel" id="donde">
-          <h2>Dónde estamos</h2>
-          <p class="address">Plaza Demostración, 3<br />50003 Zaragoza</p>
-          <p class="sample">Dirección ficticia. El mapa corresponde al centro de Zaragoza.</p>
-          <div class="map-wrap">
-            <iframe class="map" title="Mapa de Zaragoza" loading="lazy" referrerpolicy="no-referrer" src="https://www.openstreetmap.org/export/embed.html?bbox=-0.905%2C41.640%2C-0.872%2C41.658&amp;layer=mapnik&amp;marker=41.6488%2C-0.8891"></iframe>
-            <p class="map-fallback">Plaza Demostración, 3, Zaragoza. <a href="https://www.openstreetmap.org/search?query=Zaragoza%2C%20Espa%C3%B1a#map=13/41.6488/-0.8891" target="_blank" rel="noopener noreferrer">Abrir en mapa</a></p>
-          </div>
-        </article>
-      </section>
-
-      <section class="section wrap" id="reservas">
-        <h2>Reservar mesa</h2>
-        <form class="form" data-demo-form>
-          <div data-demo-fields>
-            <label>Nombre <input name="nombre" required autocomplete="name" /></label>
-            <label>Teléfono <input name="telefono" required inputmode="tel" autocomplete="tel" /></label>
-            <label>Día
-              <select name="dia" required>
-                <option value="">Elige un día</option>
-                <option>Martes</option>
-                <option>Miércoles</option>
-                <option>Jueves</option>
-                <option>Viernes</option>
-                <option>Sábado</option>
-                <option>Domingo</option>
-              </select>
-            </label>
-            <label>Hora
-              <select name="hora" required>
-                <option value="">Elige una hora</option>
-                <option>13:30</option>
-                <option>14:00</option>
-                <option>14:30</option>
-                <option>21:00</option>
-                <option>21:30</option>
-                <option>22:00</option>
-              </select>
-            </label>
-            <label>Personas <input name="personas" type="number" min="1" max="12" value="2" required /></label>
-            <button class="btn" type="submit">Solicitar la mesa</button>
-          </div>
-          <p class="ok" data-demo-ok hidden>Esto es una demostración: la reserva no se envía a ningún establecimiento.</p>
-        </form>
       </section>
     </main>
 
-    <footer class="site-footer wrap">
-      <p>Bar El Quinto Pincho · web de ejemplo</p>
-      <p>Fotos: <a href="https://unsplash.com/photos/1515443961218-a51367888e4b">paella</a>, <a href="https://unsplash.com/photos/1544025162-d76694265947">brasa</a>, <a href="https://unsplash.com/photos/1414235077428-338989a2e8c0">mesa</a> en Unsplash.</p>
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <p class="footer-brand">La Octava Tapa</p>
+          <p>Negocio ficticio. El nombre no corresponde a ningún bar de Zaragoza. Carta, horario y dirección son de ejemplo.</p>
+        </div>
+        <div>
+          <p>Calle de Sobrarbe, 21<br />50015 Zaragoza</p>
+        </div>
+        <div class="socials">
+          <a href="#redes" data-fake-link>Instagram</a>
+          <a href="#redes" data-fake-link>Facebook</a>
+          <a href="#redes" data-fake-link>Google</a>
+        </div>
+      </div>
     </footer>
+
+    <a class="wa-float" data-demo-contact="whatsapp" href="#reserva" aria-label="WhatsApp de ejemplo">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.15 6.4 2.15 11.83c0 1.74.46 3.44 1.34 4.94L2 22l5.39-1.4a10 10 0 0 0 4.65 1.18h.01c5.46 0 9.89-4.4 9.89-9.83C21.94 6.4 17.5 2 12.04 2zm5.76 14.15c-.24.68-1.4 1.3-1.94 1.38-.5.07-1.12.1-1.81-.11-.41-.13-.95-.31-1.64-.61-2.88-1.24-4.76-4.14-4.9-4.33-.14-.19-1.16-1.54-1.16-2.94s.73-2.08 1-2.37c.24-.27.64-.4 1.02-.4.13 0 .25 0 .36.01.32.01.48.03.69.53.24.58.83 2 .9 2.15.07.14.12.32.02.51-.09.19-.14.31-.28.48-.14.16-.29.36-.41.48-.14.13-.28.28-.12.54.16.26.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.22 1.37.27.14.43.12.59-.07.16-.19.68-.79.86-1.06.18-.27.36-.22.6-.13.24.1 1.54.73 1.8.86.27.13.44.2.51.31.06.11.06.64-.18 1.32z"/></svg>
+    </a>
     <div class="callbar">
-      <a class="btn" data-demo-contact="call" href="#reservas">Llamar</a>
-      <a class="btn btn-wa" data-demo-contact="whatsapp" href="#reservas">WhatsApp</a>
+      <a class="btn" href="#reserva">Reservar mesa</a>
+      <a class="btn btn-ink" data-demo-contact="whatsapp" href="#reserva">WhatsApp</a>
     </div>
-    <dialog class="dialog" data-demo-dialog aria-labelledby="demo-dialog-text">
+    <dialog class="sheet" data-demo-dialog aria-labelledby="demo-dialog-text">
       <p id="demo-dialog-text" data-demo-dialog-text></p>
       <button class="btn" type="button" data-demo-close>Entendido</button>
     </dialog>
