@@ -26,10 +26,21 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Ebro Digital",
+        "url": "https://adri109.github.io/",
+        "description": "Diseño web y automatizaciones para talleres, bares, peluquerías y tiendas de Zaragoza.",
+        "areaServed": { "@type": "City", "name": "Zaragoza" },
+        "founder": { "@type": "Person", "name": "Adrián Pérez" }
+      }
+    </script>
     <script type="module" crossorigin src="/assets/contact-B8j6rMSi.js"></script>
     <script type="module" crossorigin src="/assets/main-rqC05H2E.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/latin-600-DD3olma8.css">
-    <link rel="stylesheet" crossorigin href="/assets/portfolio-Bofq-rYu.css">
+    <link rel="stylesheet" crossorigin href="/assets/portfolio-BqFnU0WO.css">
   </head>
   <body>
     <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -40,12 +51,18 @@
           <span class="wordmark"><span class="wordmark-name">Ebro</span><span class="wordmark-digital">Digital</span></span>
         </a>
         <nav id="menu-principal" class="nav" data-nav aria-label="Secciones">
-          <a href="#trabajos">Trabajos</a>
-          <a href="#precios">Precios</a>
-          <a href="#proceso">Método</a>
-          <a href="#estudio">Estudio</a>
-          <a href="#preguntas">Preguntas</a>
-          <a href="#contacto" data-nav-contact>Contacto</a>
+          <a href="/#trabajos">Trabajos</a>
+          <a href="/tarifas/">Tarifas</a>
+          <details class="nav-sub">
+            <summary>Sectores</summary>
+            <div>
+              <a href="/talleres-zaragoza/">Talleres</a>
+              <a href="/bares-restaurantes-zaragoza/">Bares y restaurantes</a>
+              <a href="/peluquerias-zaragoza/">Peluquerías</a>
+            </div>
+          </details>
+          <a href="/guias/">Guías</a>
+          <a href="/#contacto" data-nav-contact>Contacto</a>
           <a class="btn nav-cta" data-cta href="#maqueta">Solicite su maqueta</a>
         </nav>
         <a class="btn top-cta" data-cta href="#maqueta"><span class="cta-long">Solicite su maqueta</span><span class="cta-short">Maqueta</span></a>
@@ -103,7 +120,8 @@
               <div class="sector-body">
                 <h3>Bar o restaurante</h3>
                 <p>Carta, menú del día y reserva de mesa.</p>
-                <p class="price-line">Desde 500 €</p>
+                <p class="price-line">Desde 550 €</p>
+                <p><a href="/bares-restaurantes-zaragoza/">Página del sector</a></p>
               </div>
             </article>
             <article class="sector" data-reveal>
@@ -114,6 +132,7 @@
                 <h3>Taller</h3>
                 <p>Servicios, precios orientativos y solicitud de cita.</p>
                 <p class="price-line">Desde 300 €</p>
+                <p><a href="/talleres-zaragoza/">Página del sector</a></p>
               </div>
             </article>
             <article class="sector" data-reveal>
@@ -123,7 +142,8 @@
               <div class="sector-body">
                 <h3>Peluquería</h3>
                 <p>Servicios, horario y cita online.</p>
-                <p class="price-line">Desde 300 €</p>
+                <p class="price-line">Desde 850 €</p>
+                <p><a href="/peluquerias-zaragoza/">Página del sector</a></p>
               </div>
             </article>
           </div>
@@ -134,42 +154,42 @@
         <div class="wrap">
           <div class="section-head" data-reveal>
             <h2>El precio, antes de empezar</h2>
-            <p>Son importes de partida, hasta ver el encargo. Cada plan incluye 30 días de ajustes. El dominio queda a nombre del cliente: unos 10–15 € al año.</p>
+            <p>Precios cerrados, sin IVA. Cada plan incluye 30 días de ajustes. El dominio, unos 10–15 € al año, queda a nombre del cliente. <a href="/tarifas/">Ver condiciones</a>.</p>
           </div>
           <div class="plan-grid">
             <article class="plan" data-reveal>
               <h3>Web básica</h3>
-              <p class="price"><span>desde</span> <strong>300 €</strong></p>
+              <p class="price"><span></span> <strong>300 €</strong></p>
               <p>Unos 7 días laborables.</p>
               <ul>
-                <li>Actividad, horario y mapa</li>
-                <li>Llamada y cómo llegar</li>
-                <li>Preparada para el móvil</li>
+                <li>Una página, lista para el móvil</li>
+                <li>Servicios, horario y mapa</li>
+                <li>Llamada, WhatsApp y formulario</li>
               </ul>
             </article>
             <article class="plan plan-hot" data-reveal>
-              <p class="tag">Recomendado para bares y restaurantes</p>
-              <h3>Web con carta, reservas o catálogo</h3>
-              <p class="price"><span>desde</span> <strong>500 €</strong></p>
+              <p class="tag">Para locales con carta</p>
+              <h3>Web completa + Google</h3>
+              <p class="price"><span></span> <strong>550 €</strong></p>
               <p>Unos 15 días laborables.</p>
               <ul>
                 <li>Todo lo de la básica</li>
-                <li>Carta, productos o reservas</li>
-                <li>Botón de WhatsApp</li>
+                <li>Hasta 4 páginas</li>
+                <li>Ficha de Google y carta o catálogo</li>
               </ul>
             </article>
             <article class="plan" data-reveal>
-              <h3>Automatización</h3>
-              <p class="price"><span>desde</span> <strong>150 €</strong></p>
-              <p>Una tarea, en unos 5 días laborables. El pack a medida parte de 400 €.</p>
+              <h3>Web + citas y automatización</h3>
+              <p class="price"><span></span> <strong>850 €</strong></p>
+              <p>Unos 20 días laborables.</p>
               <ul>
-                <li>Citas registradas en el calendario</li>
-                <li>Recordatorios automáticos</li>
-                <li>Facturas o volcado a una hoja de cálculo</li>
+                <li>Todo lo de la completa</li>
+                <li>Citas en su calendario y recordatorio</li>
+                <li>Una automatización y 30 min de explicación</li>
               </ul>
             </article>
           </div>
-          <p class="maintain">Mantenimiento opcional, sin permanencia. El alojamiento de una web de este tipo puede ser gratuito.</p>
+          <p class="maintain">Mantenimiento opcional: 25 € al mes, sin permanencia. <a href="/tarifas/">Tabla y lo que no incluye</a>.</p>
         </div>
       </section>
 
@@ -177,7 +197,7 @@
         <div class="wrap">
           <div class="section-head" data-reveal>
             <h2>Cómo se encarga</h2>
-            <p>Cuatro pasos. El plazo y el pago quedan escritos antes de empezar.</p>
+            <p>Cuatro pasos. El plazo y el pago quedan escritos antes de empezar. <a href="/como-trabajo/">Ver plazos y qué hay que enviar</a>.</p>
           </div>
           <div class="process-grid">
           <ol class="steps">
@@ -233,10 +253,11 @@
       <section class="section section-alt" id="preguntas">
         <div class="wrap">
           <h2 data-reveal>Preguntas frecuentes</h2>
+          <p class="quiet" data-reveal><a href="/preguntas-frecuentes/">Las quince preguntas, con el detalle</a></p>
           <div class="faq">
             <details>
               <summary>¿Cuál es el plazo de entrega?</summary>
-              <p>La web básica se entrega en unos 7 días laborables. Con carta o reservas, en unos 15. Una automatización sencilla, en unos 5. El pack a medida se fija en el presupuesto.</p>
+              <p>La web básica, unos 7 días laborables. La completa, unos 15. Con citas y automatización, unos 20. El detalle está en <a href="/tarifas/">tarifas</a>.</p>
             </details>
             <details>
               <summary>¿Qué material hace falta?</summary>
@@ -248,7 +269,7 @@
             </details>
             <details>
               <summary>¿Qué coste tiene el mantenimiento?</summary>
-              <p>Es opcional y sin permanencia. El alojamiento de una web estática puede ser gratuito.</p>
+              <p>25 € al mes, sin permanencia. Cubre los cambios pequeños después de los 30 días de ajustes.</p>
             </details>
             <details>
               <summary>¿Se pueden modificar los textos?</summary>
@@ -298,6 +319,18 @@
           <p><strong>Ebro Digital</strong></p>
           <p>Su negocio, bien explicado. Zaragoza y alrededores. Respuesta de lunes a viernes.</p>
         </div>
+        <nav aria-label="Sitio">
+          <a href="/#trabajos">Trabajos</a>
+          <a href="/tarifas/">Tarifas</a>
+          <a href="/como-trabajo/">Cómo trabajo</a>
+          <a href="/preguntas-frecuentes/">Preguntas</a>
+          <a href="/guias/">Guías</a>
+        </nav>
+        <nav aria-label="Sectores">
+          <a href="/talleres-zaragoza/">Talleres</a>
+          <a href="/bares-restaurantes-zaragoza/">Bares y restaurantes</a>
+          <a href="/peluquerias-zaragoza/">Peluquerías</a>
+        </nav>
         <nav aria-label="Legal">
           <a href="/aviso-legal/">Aviso legal</a>
           <a href="/privacidad/">Privacidad</a>
