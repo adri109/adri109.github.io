@@ -15,10 +15,19 @@
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_ES" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <script type="module" crossorigin src="/assets/contact-B8j6rMSi.js"></script>
-    <script type="module" crossorigin src="/assets/main-rqC05H2E.js"></script>
+    <script type="module" crossorigin src="/assets/tarifas-DXmL7qWb.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/contact-9SjDKc6S.js">
+    <link rel="modulepreload" crossorigin href="/assets/main-BE9P3ePt.js">
     <link rel="stylesheet" crossorigin href="/assets/latin-600-DD3olma8.css">
-    <link rel="stylesheet" crossorigin href="/assets/portfolio-BqFnU0WO.css">
+    <link rel="stylesheet" crossorigin href="/assets/portfolio-BycFXc72.css">
+      <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Tarifas — Ebro Digital" />
+    <meta name="twitter:description" content="Web básica 300 €, web completa con Google 550 € y web con citas 850 €. Sin IVA. Mantenimiento 25 € al mes, sin permanencia." />
+    <meta name="twitter:image" content="https://adri109.github.io/og.png" />
+      <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://adri109.github.io/"},{"@type":"ListItem","position":2,"name":"Tarifas","item":"https://adri109.github.io/tarifas/"}]}</script>
+      <link rel="preload" href="/assets/fraunces-latin-600-normal-BAyo8ngR.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/source-sans-3-latin-400-normal-DQi5PRDE.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/source-sans-3-latin-600-normal-DeckBYAU.woff2" as="font" type="font/woff2" crossorigin />
   </head>
   <body>
     <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -41,15 +50,16 @@
           </details>
           <a href="/guias/">Guías</a>
           <a href="/#contacto" data-nav-contact>Contacto</a>
-          <a class="btn nav-cta" data-cta href="/#maqueta">Solicite su maqueta</a>
+          <a class="btn nav-cta" data-cta href="/tarifas/">Vea las tarifas</a>
         </nav>
-        <a class="btn top-cta" data-cta href="/#maqueta"><span class="cta-long">Solicite su maqueta</span><span class="cta-short">Maqueta</span></a>
+        <a class="btn top-cta" data-cta href="/tarifas/"><span class="cta-long">Vea las tarifas</span><span class="cta-short">Tarifas</span></a>
         <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="menu-principal">
           <span class="nav-toggle-bars" aria-hidden="true"></span>
           <span class="sr-only">Abrir menú</span>
         </button>
       </div>
     </header>
+    <nav class="crumbs" aria-label="Miga de pan"><a href="/">Inicio</a> <span aria-hidden="true">/</span> <span aria-current="page">Tarifas</span></nav>
     <main id="contenido" class="section">
       <div class="wrap">
         <p class="kicker">Precios cerrados</p>
@@ -133,9 +143,36 @@
           <li>Cambios después de los 30 días, salvo que se contrate el mantenimiento.</li>
           <li>Publicar el negocio en una plataforma que cobra comisión por cada cita o cada reserva.</li>
         </ul>
+        <h2>Calcule el encargo</h2>
+        <form class="calc" id="presupuesto" data-quote>
+          <fieldset>
+            <legend>Paquete</legend>
+            <label><input type="radio" name="paquete" value="" checked /> Sin paquete, solo extras</label>
+            <label><input type="radio" name="paquete" value="basica" /> Web básica · 300 €</label>
+            <label><input type="radio" name="paquete" value="completa" /> Web completa + Google · 550 €</label>
+            <label><input type="radio" name="paquete" value="citas" /> Web + citas y automatización · 850 €</label>
+          </fieldset>
+          <fieldset>
+            <legend>Extras</legend>
+            <label><input type="checkbox" data-extra value="google" /> Ficha de Google · 90 € <span class="extra-note" hidden>Ya incluido en el paquete.</span></label>
+            <label><input type="checkbox" data-extra value="carta" /> Carta con código QR · 150 € <span class="extra-note" hidden>Ya incluido en el paquete.</span></label>
+            <label><input type="checkbox" data-extra value="whatsapp" /> Botón de WhatsApp en una web existente · 60 € <span class="extra-note" hidden>Ya incluido en el paquete.</span></label>
+          </fieldset>
+          <fieldset>
+            <legend>Mantenimiento</legend>
+            <label><input type="checkbox" data-maint /> 25 € al mes, sin permanencia. No entra en el pago del encargo.</label>
+          </fieldset>
+          <div class="calc-result" aria-live="polite">
+            <p data-quote-empty>Seleccione un paquete o un extra para ver el importe.</p>
+            <p data-quote-net hidden></p>
+            <p data-quote-gross hidden></p>
+            <p data-quote-split hidden></p>
+            <p data-quote-month hidden></p>
+          </div>
+        </form>
         <h2>Cómo se paga</h2>
         <p>Un 50 % al empezar, cuando la propuesta ya está aceptada, y un 50 % al entregar. La maqueta previa, si se pide, no se cobra. Si no le convence, no hay encargo.</p>
-        <p><a class="btn" href="/#maqueta">Solicite su maqueta gratuita</a></p>
+        <p><a class="btn" href="/como-trabajo/">Vea cómo se encarga</a></p>
       </div>
     </main>
     <footer class="site-footer">

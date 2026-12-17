@@ -33,14 +33,20 @@
         "name": "Ebro Digital",
         "url": "https://adri109.github.io/",
         "description": "Diseño web y automatizaciones para talleres, bares, peluquerías y tiendas de Zaragoza.",
-        "areaServed": { "@type": "City", "name": "Zaragoza" },
+        "areaServed": [
+          { "@type": "City", "name": "Zaragoza" },
+          { "@type": "City", "name": "Caspe" }
+        ],
         "founder": { "@type": "Person", "name": "Adrián Pérez" }
       }
     </script>
-    <script type="module" crossorigin src="/assets/contact-B8j6rMSi.js"></script>
-    <script type="module" crossorigin src="/assets/main-rqC05H2E.js"></script>
+    <script type="module" crossorigin src="/assets/contact-9SjDKc6S.js"></script>
+    <script type="module" crossorigin src="/assets/main-BE9P3ePt.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/latin-600-DD3olma8.css">
-    <link rel="stylesheet" crossorigin href="/assets/portfolio-BqFnU0WO.css">
+    <link rel="stylesheet" crossorigin href="/assets/portfolio-BycFXc72.css">
+      <link rel="preload" href="/assets/fraunces-latin-600-normal-BAyo8ngR.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/source-sans-3-latin-400-normal-DQi5PRDE.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/source-sans-3-latin-600-normal-DeckBYAU.woff2" as="font" type="font/woff2" crossorigin />
   </head>
   <body>
     <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -63,9 +69,9 @@
           </details>
           <a href="/guias/">Guías</a>
           <a href="/#contacto" data-nav-contact>Contacto</a>
-          <a class="btn nav-cta" data-cta href="#maqueta">Solicite su maqueta</a>
+          <a class="btn nav-cta" data-cta href="/tarifas/">Vea las tarifas</a>
         </nav>
-        <a class="btn top-cta" data-cta href="#maqueta"><span class="cta-long">Solicite su maqueta</span><span class="cta-short">Maqueta</span></a>
+        <a class="btn top-cta" data-cta href="/tarifas/"><span class="cta-long">Vea las tarifas</span><span class="cta-short">Tarifas</span></a>
         <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="menu-principal">
           <span class="nav-toggle-bars" aria-hidden="true"></span>
           <span class="sr-only">Abrir menú</span>
@@ -87,8 +93,8 @@
               <li>Presupuesto cerrado</li>
             </ul>
             <div class="hero-actions">
-              <a class="btn" data-cta href="#maqueta">Solicite su maqueta gratuita</a>
-              <a class="btn btn-ghost" href="#trabajos">Vea los ejemplos</a>
+              <a class="btn" href="/tarifas/">Vea las tarifas</a>
+              <a class="btn btn-ghost" href="/como-trabajo/">Cómo se encarga</a>
             </div>
           </div>
           <div class="mock">
@@ -294,7 +300,8 @@
       <section class="cta-band" id="maqueta">
         <div class="wrap">
           <h2>La maqueta no se cobra. Si no le convence, no hay encargo.</h2>
-          <a class="btn btn-light" data-cta href="#contacto">Solicite su maqueta gratuita</a>
+          <a class="btn btn-light" href="/como-trabajo/">Vea cómo se encarga</a>
+          <p class="soon" data-contact-soon>Contacto disponible próximamente.</p>
         </div>
       </section>
 
@@ -305,9 +312,9 @@
             <p class="quiet">Cuéntenos el oficio y el barrio. Respondemos nosotros.</p>
           </div>
           <div class="contact-panel">
-            <a class="btn" data-contact="email" hidden><span data-email-text></span></a>
-            <a class="btn" data-contact="whatsapp" hidden>WhatsApp</a>
-            <a class="btn btn-ghost" data-contact="calendly" hidden target="_blank" rel="noopener noreferrer">Reserve una llamada de 15 minutos</a>
+            <a class="btn" data-contact="email" href="/tarifas/" hidden><span data-email-text></span></a>
+            <a class="btn" data-contact="whatsapp" href="/tarifas/" hidden>WhatsApp</a>
+            <a class="btn btn-ghost" data-contact="calendly" href="/tarifas/" hidden target="_blank" rel="noopener noreferrer">Reserve una llamada de 15 minutos</a>
           </div>
         </div>
       </section>
@@ -337,7 +344,7 @@
         </nav>
       </div>
     </footer>
-    <a class="wa-float btn" data-contact="whatsapp" hidden>WhatsApp</a>
-    <a class="sticky-cta btn" data-sticky-cta data-cta href="#maqueta" hidden>Solicite su maqueta</a>
+    <a class="wa-float btn" data-contact="whatsapp" href="/tarifas/" hidden>WhatsApp</a>
+    <a class="sticky-cta btn" data-sticky-cta href="/tarifas/" hidden>Vea las tarifas</a>
   </body>
 </html>

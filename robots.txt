@@ -1,7 +1,4 @@
 User-agent: *
 Allow: /
 
-# Las webs de demostración llevan noindex para que no aparezcan
-# como negocios reales. No se bloquean: así el buscador puede leer
-# esa etiqueta.
 Sitemap: https://adri109.github.io/sitemap.xml
