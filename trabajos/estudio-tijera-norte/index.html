@@ -9,10 +9,10 @@
     <meta name="theme-color" content="#161616" />
     <link rel="canonical" href="https://adri109.github.io/trabajos/estudio-tijera-norte/" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <script type="module" crossorigin src="/assets/salon-2dSwMMU-.js"></script>
+    <script type="module" crossorigin src="/assets/salon-pi3Idyp4.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/contact-9SjDKc6S.js">
-    <link rel="modulepreload" crossorigin href="/assets/demo-ui-CugvjIz5.js">
-    <link rel="stylesheet" crossorigin href="/assets/demo-ui-DF2YMsyv.css">
+    <link rel="modulepreload" crossorigin href="/assets/demo-ui-BW1XUkBy.js">
+    <link rel="stylesheet" crossorigin href="/assets/demo-ui-DaUH-Klz.css">
     <link rel="stylesheet" crossorigin href="/assets/salon-BIc0fTHV.css">
       <meta property="og:image" content="https://adri109.github.io/og.png" />
     <meta property="og:image:width" content="1200" />
@@ -27,7 +27,7 @@
   <body>
     <a class="skip" href="#contenido">Saltar al contenido</a>
     <div class="sticky-stack">
-      <p class="demo-bar"><a href="/tarifas/">Web de ejemplo diseñada por Ebro Digital · Vea las tarifas</a></p>
+      <p class="demo-bar"><strong>Demo de ejemplo · Negocio ficticio</strong><a href="/">Ebro Digital</a><a href="/trabajos/taller-octavo-piston/">Taller</a><a href="/trabajos/bar-el-quinto-pincho/">Bar</a><a href="/tarifas/">Tarifas</a></p>
       <header class="top">
         <div class="wrap top-row">
           <a class="brand" href="#contenido">
@@ -94,48 +94,45 @@
             <article><h3>Nuria Beltrán</h3><p class="quiet">Mechas y tratamientos. Martes a viernes.</p></article>
           </div>
         </div>
-        <form class="form" data-demo-form data-reveal>
-          <div data-demo-fields>
-            <label>Servicio
-              <select name="servicio" required>
-                <option value="">Seleccione</option>
-                <option>Corte</option>
-                <option>Corte y brushing</option>
-                <option>Color</option>
-                <option>Mechas</option>
-                <option>Tratamiento</option>
-                <option>Recogido</option>
-              </select>
-            </label>
-            <label>Profesional
-              <select name="profesional" data-stylist required>
-                <option value="">Seleccione</option>
-                <option value="marina">Marina Soler</option>
-                <option value="andres">Andrés Vidal</option>
-                <option value="nuria">Nuria Beltrán</option>
-              </select>
-            </label>
-            <p class="stylist-note quiet" data-stylist-note aria-live="polite"></p>
-            <label>Día
-              <select name="dia" required>
-                <option value="">Seleccione</option>
-                <option>Martes</option><option>Miércoles</option><option>Jueves</option>
-                <option>Viernes</option><option>Sábado</option>
-              </select>
-            </label>
-            <label>Hora
-              <select name="hora" required>
-                <option value="">Seleccione</option>
-                <option>10:00</option><option>11:30</option><option>13:00</option>
-                <option>16:00</option><option>17:30</option><option>19:00</option>
-              </select>
-            </label>
-            <label>Nombre <input name="nombre" required autocomplete="name" /></label>
-            <label>Teléfono <input name="telefono" required inputmode="tel" autocomplete="tel" /></label>
-            <button class="btn" type="submit">Solicitar la hora</button>
+        <div class="wpanel" data-wizard data-reveal>
+          <p data-wlabel>Paso 1 de 3</p>
+          <section data-wstep data-required>
+            <h3>Servicio</h3>
+            <div class="wchoices">
+              <button type="button" class="wchoice" data-choice data-value="corte" data-label="Corte, 40 min, desde 22 €">Corte<small>40 min · desde 22 €</small></button>
+              <button type="button" class="wchoice" data-choice data-value="brushing" data-label="Corte y brushing, 1 h, desde 32 €">Corte y brushing<small>1 h · desde 32 €</small></button>
+              <button type="button" class="wchoice" data-choice data-value="color" data-label="Color, 1,5 h, desde 48 €">Color<small>1,5 h · desde 48 €</small></button>
+              <button type="button" class="wchoice" data-choice data-value="mechas" data-label="Mechas, 2,5 h, desde 75 €">Mechas<small>2,5 h · desde 75 €</small></button>
+              <button type="button" class="wchoice" data-choice data-value="tratamiento" data-label="Tratamiento, 45 min, desde 28 €">Tratamiento<small>45 min · desde 28 €</small></button>
+            </div>
+            <p class="werror" data-werror role="alert"></p>
+            <div class="wnav"><button class="btn" type="button" data-wnext>Siguiente</button></div>
+          </section>
+          <section data-wstep data-required hidden>
+            <h3>Franja</h3>
+            <div class="wchoices">
+              <button type="button" class="wchoice" data-choice data-value="ma-10" data-label="Martes 10:00">Martes 10:00</button>
+              <button type="button" class="wchoice" data-choice data-value="mi-1130" data-label="Miércoles 11:30">Miércoles 11:30</button>
+              <button type="button" class="wchoice" data-choice data-value="ju-16" data-label="Jueves 16:00">Jueves 16:00</button>
+              <button type="button" class="wchoice" data-choice data-value="vi-1730" data-label="Viernes 17:30">Viernes 17:30</button>
+              <button type="button" class="wchoice" data-choice data-value="sa-11" data-label="Sábado 11:00">Sábado 11:00</button>
+            </div>
+            <p class="werror" data-werror role="alert"></p>
+            <div class="wnav"><button class="btn btn-ghost" type="button" data-wback>Atrás</button><button class="btn" type="button" data-wnext>Ver la cita</button></div>
+          </section>
+          <section data-wstep hidden>
+            <h3>Resumen</h3>
+            <p data-wpreview></p>
+            <p class="quiet">Precios y duraciones de esta demostración. El color y las mechas se confirman según el largo.</p>
+            <div class="wnav"><button class="btn btn-ghost" type="button" data-wback>Atrás</button><button class="btn" type="button" data-wnext>Confirmar la cita de ejemplo</button></div>
+          </section>
+          <div class="wdone" data-wdone hidden>
+            <h3>Cita de ejemplo confirmada</h3>
+            <p data-wsummary></p>
+            <p>No se ha reservado ninguna hora ni se ha enviado nada.</p>
+            <button class="btn" type="button" data-wreset>Otra cita</button>
           </div>
-          <p class="ok" data-demo-ok hidden>Solicitud de ejemplo anotada en esta página. No se ha reservado ninguna hora ni se ha enviado nada.</p>
-        </form>
+        </div>
       </section>
 
       <section class="section wrap" id="galeria">

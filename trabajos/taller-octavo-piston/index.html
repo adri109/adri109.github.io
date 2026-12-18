@@ -9,11 +9,11 @@
     <meta name="theme-color" content="#0e0f12" />
     <link rel="canonical" href="https://adri109.github.io/trabajos/taller-octavo-piston/" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <script type="module" crossorigin src="/assets/taller-4zIEXJ4c.js"></script>
+    <script type="module" crossorigin src="/assets/taller-BsAA1Qix.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/contact-9SjDKc6S.js">
-    <link rel="modulepreload" crossorigin href="/assets/demo-ui-CugvjIz5.js">
-    <link rel="stylesheet" crossorigin href="/assets/demo-ui-DF2YMsyv.css">
-    <link rel="stylesheet" crossorigin href="/assets/taller-BPdq98ZK.css">
+    <link rel="modulepreload" crossorigin href="/assets/demo-ui-BW1XUkBy.js">
+    <link rel="stylesheet" crossorigin href="/assets/demo-ui-DaUH-Klz.css">
+    <link rel="stylesheet" crossorigin href="/assets/taller-Bv6jxVdv.css">
       <meta property="og:image" content="https://adri109.github.io/og.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -27,7 +27,7 @@
   <body>
     <a class="skip" href="#contenido">Saltar al contenido</a>
     <div class="sticky-stack">
-      <p class="demo-bar"><a href="/tarifas/">Web de ejemplo diseñada por Ebro Digital · Vea las tarifas</a></p>
+      <p class="demo-bar"><strong>Demo de ejemplo · Negocio ficticio</strong><a href="/">Ebro Digital</a><a href="/trabajos/bar-el-quinto-pincho/">Bar</a><a href="/trabajos/estudio-tijera-norte/">Peluquería</a><a href="/tarifas/">Tarifas</a></p>
       <header class="top">
         <div class="wrap top-row">
           <a class="brand" href="#contenido">
@@ -87,14 +87,22 @@
           <h2>Trabajos habituales</h2>
           <p>Precios de partida de esta demostración, pensados para un turismo en Zaragoza. El presupuesto real depende del vehículo.</p>
         </div>
-        <ul class="jobs">
-          <li data-reveal><span>Revisión general</span><strong>desde 45&nbsp;€</strong><small>Estado del vehículo e intervenciones recomendadas, por escrito.</small></li>
-          <li data-reveal><span>Aceite y filtros</span><strong>desde 59&nbsp;€</strong><small>Se confirma la especificación antes de pedir el recambio.</small></li>
-          <li data-reveal><span>Frenos, por eje</span><strong>desde 95&nbsp;€</strong><small>Pastillas y, si procede, discos. Se enseña la pieza sustituida.</small></li>
-          <li data-reveal><span>Preparación para la ITV</span><strong>desde 39&nbsp;€</strong><small>Luces, frenos, emisiones y los puntos que suelen suspender.</small></li>
-          <li data-reveal><span>Diagnosis</span><strong>desde 35&nbsp;€</strong><small>Lectura de averías y explicación clara de qué conviene hacer ahora.</small></li>
-          <li data-reveal><span>Neumáticos</span><strong>según medida</strong><small>Montaje, válvula y equilibrado. La medida se confirma antes de pedirlos.</small></li>
-        </ul>
+        <div class="table-wrap">
+          <table class="jobs-table">
+            <caption class="note">Tiempos y precios de partida de esta demostración, para un turismo. El presupuesto real depende del vehículo.</caption>
+            <thead>
+              <tr><th>Trabajo</th><th>Tiempo en el taller</th><th>Precio de partida</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Revisión</td><td>Unas 1,5 h</td><td>desde 45 €</td></tr>
+              <tr><td>Frenos, por eje</td><td>Unas 2 h</td><td>desde 95 €</td></tr>
+              <tr><td>Pre-revisión de ITV</td><td>Unas 1 h</td><td>desde 39 €</td></tr>
+              <tr><td>Neumáticos</td><td>Unos 45 min</td><td>según medida</td></tr>
+              <tr><td>Diagnóstico</td><td>Unos 40 min</td><td>desde 35 €</td></tr>
+              <tr><td>Aceite y filtros</td><td>Unos 40 min</td><td>desde 59 €</td></tr>
+            </tbody>
+          </table>
+        </div>
         <p class="note" style="margin-top: 0.8rem">Importes de ejemplo. Este taller no existe.</p>
       </section>
 
@@ -105,45 +113,54 @@
         </div>
         <div class="quote-grid">
           <div class="estimate" data-reveal>
-            <p class="kicker">Estimación de ejemplo</p>
-            <p id="estimate-text" data-estimate aria-live="polite">Seleccione vehículo y trabajo para ver una orientación.</p>
+            <p class="kicker">Pedir cita en taller (demo)</p>
+            <p id="estimate-text" data-estimate aria-live="polite">Elija servicio, vehículo y hora. La confirmación se queda en esta página.</p>
           </div>
-          <form class="form" data-demo-form data-reveal>
-            <div data-demo-fields>
-              <label>Vehículo
-                <select name="vehiculo" data-vehicle required>
-                  <option value="">Seleccione</option>
-                  <option value="turismo">Turismo</option>
-                  <option value="suv">SUV o todocamino</option>
-                  <option value="furgoneta">Furgoneta</option>
-                  <option value="moto">Moto</option>
-                </select>
-              </label>
-              <label>Trabajo
-                <select name="trabajo" data-service required>
-                  <option value="">Seleccione</option>
-                  <option value="revision">Revisión general</option>
-                  <option value="aceite">Aceite y filtros</option>
-                  <option value="frenos">Frenos</option>
-                  <option value="itv">Preparación para la ITV</option>
-                  <option value="diagnosis">Diagnosis</option>
-                  <option value="neumaticos">Neumáticos</option>
-                </select>
-              </label>
-              <label>Nombre <input name="nombre" required autocomplete="name" /></label>
-              <label>Teléfono <input name="telefono" required inputmode="tel" autocomplete="tel" /></label>
-              <label>Día preferente
-                <select name="dia" required>
-                  <option value="">Seleccione</option>
-                  <option>Lunes</option><option>Martes</option><option>Miércoles</option>
-                  <option>Jueves</option><option>Viernes</option><option>Sábado</option>
-                </select>
-              </label>
-              <label class="check"><input type="checkbox" name="aviso" /> Deseo un aviso cuando toque la siguiente revisión, a los 12 meses o a los 10.000&nbsp;km.</label>
-              <button class="btn" type="submit">Enviar solicitud</button>
+          <div class="wpanel" data-wizard data-reveal>
+            <p data-wlabel>Paso 1 de 3</p>
+            <section data-wstep data-required>
+              <h3>Servicio</h3>
+              <div class="wchoices">
+                <button type="button" class="wchoice" data-choice data-value="revision" data-label="Revisión">Revisión<small>Unas 1,5 h · desde 45 €</small></button>
+                <button type="button" class="wchoice" data-choice data-value="frenos" data-label="Frenos">Frenos<small>Unas 2 h · desde 95 €</small></button>
+                <button type="button" class="wchoice" data-choice data-value="itv" data-label="Pre-revisión de ITV">Pre-revisión de ITV<small>Unas 1 h · desde 39 €</small></button>
+                <button type="button" class="wchoice" data-choice data-value="neumaticos" data-label="Neumáticos">Neumáticos<small>Unos 45 min · según medida</small></button>
+                <button type="button" class="wchoice" data-choice data-value="diagnosis" data-label="Diagnóstico">Diagnóstico<small>Unos 40 min · desde 35 €</small></button>
+              </div>
+              <p class="werror" data-werror role="alert"></p>
+              <div class="wnav"><button class="btn" type="button" data-wnext>Siguiente</button></div>
+            </section>
+            <section data-wstep data-required hidden>
+              <h3>Vehículo</h3>
+              <div class="wchoices">
+                <button type="button" class="wchoice" data-choice data-value="turismo" data-label="Turismo">Turismo</button>
+                <button type="button" class="wchoice" data-choice data-value="suv" data-label="SUV">SUV</button>
+                <button type="button" class="wchoice" data-choice data-value="furgoneta" data-label="Furgoneta">Furgoneta</button>
+                <button type="button" class="wchoice" data-choice data-value="moto" data-label="Moto">Moto</button>
+              </div>
+              <p class="werror" data-werror role="alert"></p>
+              <div class="wnav"><button class="btn btn-ghost" type="button" data-wback>Atrás</button><button class="btn" type="button" data-wnext>Siguiente</button></div>
+            </section>
+            <section data-wstep data-required hidden>
+              <h3>Día y hora</h3>
+              <div class="wchoices">
+                <button type="button" class="wchoice" data-choice data-value="lun-9" data-label="Lunes 9:00">Lunes 9:00</button>
+                <button type="button" class="wchoice" data-choice data-value="mar-16" data-label="Martes 16:30">Martes 16:30</button>
+                <button type="button" class="wchoice" data-choice data-value="mie-9" data-label="Miércoles 9:30">Miércoles 9:30</button>
+                <button type="button" class="wchoice" data-choice data-value="jue-17" data-label="Jueves 17:00">Jueves 17:00</button>
+                <button type="button" class="wchoice" data-choice data-value="vie-10" data-label="Viernes 10:00">Viernes 10:00</button>
+                <button type="button" class="wchoice" data-choice data-value="sab-9" data-label="Sábado 9:30">Sábado 9:30</button>
+              </div>
+              <p class="werror" data-werror role="alert"></p>
+              <div class="wnav"><button class="btn btn-ghost" type="button" data-wback>Atrás</button><button class="btn" type="button" data-wnext>Ver la cita</button></div>
+            </section>
+            <div class="wdone" data-wdone hidden>
+              <h3>Cita de ejemplo</h3>
+              <p data-wsummary></p>
+              <p>No se ha enviado a ningún taller. Puede repetirla.</p>
+              <button class="btn" type="button" data-wreset>Otra cita</button>
             </div>
-            <p class="ok" data-demo-ok hidden>Solicitud de ejemplo anotada en esta página. No se ha enviado a ningún taller y no se programará ningún aviso.</p>
-          </form>
+          </div>
         </div>
         <ol class="steps">
           <li data-reveal><span class="num">01</span><div><h3>Se deja el vehículo</h3><p class="note">Se anota el kilometraje y el motivo de la visita.</p></div></li>

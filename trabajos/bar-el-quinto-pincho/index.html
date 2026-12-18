@@ -10,8 +10,8 @@
     <link rel="canonical" href="https://adri109.github.io/trabajos/bar-el-quinto-pincho/" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <script type="module" crossorigin src="/assets/contact-9SjDKc6S.js"></script>
-    <script type="module" crossorigin src="/assets/demo-ui-CugvjIz5.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/demo-ui-DF2YMsyv.css">
+    <script type="module" crossorigin src="/assets/demo-ui-BW1XUkBy.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/demo-ui-DaUH-Klz.css">
     <link rel="stylesheet" crossorigin href="/assets/tasca-CqQ2NVEN.css">
     <link rel="stylesheet" crossorigin href="/assets/latin-600-DD3olma8.css">
       <meta property="og:image" content="https://adri109.github.io/og.png" />
@@ -27,7 +27,7 @@
   <body>
     <a class="skip" href="#contenido">Saltar al contenido</a>
     <div class="sticky-stack">
-      <p class="demo-bar"><a href="/tarifas/">Web de ejemplo diseñada por Ebro Digital · Vea las tarifas</a></p>
+      <p class="demo-bar"><strong>Demo de ejemplo · Negocio ficticio</strong><a href="/">Ebro Digital</a><a href="/trabajos/taller-octavo-piston/">Taller</a><a href="/trabajos/estudio-tijera-norte/">Peluquería</a><a href="/tarifas/">Tarifas</a></p>
       <header class="top">
         <div class="wrap top-row">
           <a class="brand" href="#contenido">
@@ -89,30 +89,34 @@
           <h2>La carta</h2>
           <p>Precios de ejemplo para un bar de Zaragoza. Los alérgenos figuran junto a cada plato.</p>
         </div>
-        <div class="filters" role="group" aria-label="Filtrar la carta">
+        <div class="filters" role="group" aria-label="Sección de la carta">
           <button type="button" data-filter="todas" aria-pressed="true">Todo</button>
           <button type="button" data-filter="tapas" aria-pressed="false">Tapas</button>
           <button type="button" data-filter="raciones" aria-pressed="false">Raciones</button>
           <button type="button" data-filter="dia" aria-pressed="false">Menú del día</button>
-          <button type="button" data-filter="dulce" aria-pressed="false">Dulce</button>
-          <button type="button" data-filter="barra" aria-pressed="false">Barra</button>
+          <button type="button" data-filter="bebidas" aria-pressed="false">Bebidas</button>
+        </div>
+        <div class="filters" role="group" aria-label="Preferencias">
+          <button type="button" data-diet="gluten" aria-pressed="false">Sin gluten</button>
+          <button type="button" data-diet="veg" aria-pressed="false">Vegetariano</button>
         </div>
 
         <div data-cat="tapas">
           <h2>Tapas</h2>
-          <article class="dish"><div><h3>Croqueta de ternasco <span class="tags"><abbr title="Gluten">GL</abbr><abbr title="Lácteos">LA</abbr><abbr title="Huevo">HU</abbr></span></h3><p>Cuatro unidades, bechamel de ternasco.</p></div><strong>9,50&nbsp;€</strong></article>
-          <article class="dish"><div><h3>Patatas bravas <span class="tags"><abbr title="Sulfitos">SU</abbr></span></h3><p>Salsa brava y alioli suave.</p></div><strong>6,50&nbsp;€</strong></article>
-          <article class="dish"><div><h3>Ensaladilla <span class="tags"><abbr title="Huevo">HU</abbr><abbr title="Pescado">PE</abbr></span></h3><p>Bonito, patata y aceituna.</p></div><strong>7,00&nbsp;€</strong></article>
+          <article class="dish" data-gluten="1" data-animal="1"><div><h3>Croqueta de ternasco <span class="tags"><abbr title="Gluten">GL</abbr><abbr title="Lácteos">LA</abbr><abbr title="Huevo">HU</abbr></span></h3><p>Cuatro unidades, bechamel de ternasco.</p></div><strong>9,50&nbsp;€</strong></article>
+          <article class="dish"><div><h3>Patatas bravas <span class="tags"><abbr title="Sulfitos">SU</abbr></span></h3><p>Salsa brava y alioli suave. Sin gluten en esta carta de ejemplo.</p></div><strong>6,50&nbsp;€</strong></article>
+          <article class="dish" data-animal="1"><div><h3>Ensaladilla <span class="tags"><abbr title="Huevo">HU</abbr><abbr title="Pescado">PE</abbr></span></h3><p>Bonito, patata y aceituna.</p></div><strong>7,00&nbsp;€</strong></article>
         </div>
         <div data-cat="raciones">
           <h2>Raciones</h2>
-          <article class="dish"><div><h3>Huevos rotos con longaniza <span class="tags"><abbr title="Huevo">HU</abbr></span></h3><p>Para compartir, con patata paja.</p></div><strong>12,50&nbsp;€</strong></article>
-          <article class="dish"><div><h3>Ensalada de tomate y bonito <span class="tags"><abbr title="Pescado">PE</abbr></span></h3><p>Tomate de temporada, cebolla y aceite.</p></div><strong>11,00&nbsp;€</strong></article>
-          <article class="dish"><div><h3>Arroz del día <span class="tags"><abbr title="Marisco">MA</abbr><abbr title="Pescado">PE</abbr></span></h3><p>Según mercado. Mínimo dos personas.</p></div><strong>15,00&nbsp;€</strong></article>
+          <article class="dish" data-animal="1"><div><h3>Huevos rotos con longaniza <span class="tags"><abbr title="Huevo">HU</abbr></span></h3><p>Para compartir, con patata paja.</p></div><strong>12,50&nbsp;€</strong></article>
+          <article class="dish" data-animal="1"><div><h3>Ensalada de tomate y bonito <span class="tags"><abbr title="Pescado">PE</abbr></span></h3><p>Tomate de temporada, cebolla y aceite.</p></div><strong>11,00&nbsp;€</strong></article>
+          <article class="dish" data-animal="1"><div><h3>Arroz del día <span class="tags"><abbr title="Marisco">MA</abbr><abbr title="Pescado">PE</abbr></span></h3><p>Según mercado. Mínimo dos personas.</p></div><strong>15,00&nbsp;€</strong></article>
+          <article class="dish"><div><h3>Escalivada</h3><p>Verdura asada, aceite y sal. Sin gluten en esta carta de ejemplo.</p></div><strong>9,00&nbsp;€</strong></article>
         </div>
         <div data-cat="dia">
           <h2>Menú del día</h2>
-          <article class="day-card">
+          <article class="day-card" data-gluten="1" data-animal="1">
             <p>De lunes a viernes, mediodía. Pan, bebida y postre incluidos.</p>
             <ol>
               <li>Primero: lentejas estofadas o ensalada de la casa.</li>
@@ -125,11 +129,11 @@
         <div data-cat="dulce">
           <h2>Dulce</h2>
           <article class="dish"><div><h3>Flan de huevo <span class="tags"><abbr title="Huevo">HU</abbr><abbr title="Lácteos">LA</abbr></span></h3><p>Hecho en casa, con caramelo.</p></div><strong>4,50&nbsp;€</strong></article>
-          <article class="dish"><div><h3>Tarta de queso <span class="tags"><abbr title="Gluten">GL</abbr><abbr title="Lácteos">LA</abbr><abbr title="Huevo">HU</abbr></span></h3><p>Porción individual.</p></div><strong>5,50&nbsp;€</strong></article>
+          <article class="dish" data-gluten="1"><div><h3>Tarta de queso <span class="tags"><abbr title="Gluten">GL</abbr><abbr title="Lácteos">LA</abbr><abbr title="Huevo">HU</abbr></span></h3><p>Porción individual.</p></div><strong>5,50&nbsp;€</strong></article>
         </div>
-        <div data-cat="barra">
-          <h2>En la barra</h2>
-          <article class="dish"><div><h3>Caña</h3><p>Cerveza de grifo.</p></div><strong>2,20&nbsp;€</strong></article>
+        <div data-cat="bebidas">
+          <h2>Bebidas</h2>
+          <article class="dish" data-gluten="1"><div><h3>Caña</h3><p>Cerveza de grifo. Lleva gluten.</p></div><strong>2,20&nbsp;€</strong></article>
           <article class="dish"><div><h3>Copa de Cariñena <span class="tags"><abbr title="Sulfitos">SU</abbr></span></h3><p>Tinto joven o blanco, según el día.</p></div><strong>3,00&nbsp;€</strong></article>
           <article class="dish"><div><h3>Refresco o agua</h3><p>Botella de 33&nbsp;cl o jarra de agua.</p></div><strong>2,00&nbsp;€</strong></article>
         </div>
@@ -155,35 +159,62 @@
         <div data-reveal>
           <h2>Reservar mesa</h2>
           <p class="note">Indique día, hora y comensales. En esta demostración la reserva no se envía.</p>
-          <form class="form" data-demo-form>
-            <div data-demo-fields>
-              <label>Nombre <input name="nombre" required autocomplete="name" /></label>
-              <label>Teléfono <input name="telefono" required inputmode="tel" autocomplete="tel" /></label>
-              <label>Comensales
-                <select name="comensales" required>
-                  <option value="">Seleccione</option>
-                  <option>2</option><option>3</option><option>4</option><option>5</option><option>6</option>
-                </select>
-              </label>
-              <label>Día
-                <select name="dia" required>
-                  <option value="">Seleccione</option>
-                  <option>Martes</option><option>Miércoles</option><option>Jueves</option>
-                  <option>Viernes</option><option>Sábado</option><option>Domingo</option>
-                </select>
-              </label>
-              <label>Hora
-                <select name="hora" required>
-                  <option value="">Seleccione</option>
-                  <option>13:30</option><option>14:00</option><option>14:30</option>
-                  <option>21:00</option><option>21:30</option><option>22:00</option>
-                </select>
-              </label>
-              <label>Nota <textarea name="nota" rows="3" placeholder="Trona, alergia, celebración"></textarea></label>
-              <button class="btn" type="submit">Solicitar la mesa</button>
+          <div class="wpanel" data-wizard>
+            <p data-wlabel>Paso 1 de 4</p>
+            <section data-wstep data-required>
+              <h3>Comensales</h3>
+              <div class="wchoices">
+                <button type="button" class="wchoice" data-choice data-value="2" data-label="2 personas">2</button>
+                <button type="button" class="wchoice" data-choice data-value="3" data-label="3 personas">3</button>
+                <button type="button" class="wchoice" data-choice data-value="4" data-label="4 personas">4</button>
+                <button type="button" class="wchoice" data-choice data-value="5" data-label="5 personas">5</button>
+                <button type="button" class="wchoice" data-choice data-value="6" data-label="6 personas">6</button>
+              </div>
+              <p class="werror" data-werror role="alert"></p>
+              <div class="wnav"><button class="btn" type="button" data-wnext>Siguiente</button></div>
+            </section>
+            <section data-wstep data-required hidden>
+              <h3>Día</h3>
+              <div class="wchoices">
+                <button type="button" class="wchoice" data-choice data-value="mar" data-label="Martes">Martes</button>
+                <button type="button" class="wchoice" data-choice data-value="mie" data-label="Miércoles">Miércoles</button>
+                <button type="button" class="wchoice" data-choice data-value="jue" data-label="Jueves">Jueves</button>
+                <button type="button" class="wchoice" data-choice data-value="vie" data-label="Viernes">Viernes</button>
+                <button type="button" class="wchoice" data-choice data-value="sab" data-label="Sábado">Sábado</button>
+                <button type="button" class="wchoice" data-choice data-value="dom" data-label="Domingo">Domingo</button>
+              </div>
+              <p class="werror" data-werror role="alert"></p>
+              <div class="wnav"><button class="btn btn-ghost" type="button" data-wback>Atrás</button><button class="btn" type="button" data-wnext>Siguiente</button></div>
+            </section>
+            <section data-wstep data-required hidden>
+              <h3>Turno</h3>
+              <div class="wchoices">
+                <button type="button" class="wchoice" data-choice data-value="comida" data-label="Comida">Comida</button>
+                <button type="button" class="wchoice" data-choice data-value="cena" data-label="Cena">Cena</button>
+              </div>
+              <p class="werror" data-werror role="alert"></p>
+              <div class="wnav"><button class="btn btn-ghost" type="button" data-wback>Atrás</button><button class="btn" type="button" data-wnext>Siguiente</button></div>
+            </section>
+            <section data-wstep data-required data-hours hidden>
+              <h3>Hora</h3>
+              <div class="wchoices">
+                <button type="button" class="wchoice" data-choice data-shift="comida" data-value="1330" data-label="13:30">13:30</button>
+                <button type="button" class="wchoice" data-choice data-shift="comida" data-value="1400" data-label="14:00">14:00</button>
+                <button type="button" class="wchoice" data-choice data-shift="comida" data-value="1430" data-label="14:30">14:30</button>
+                <button type="button" class="wchoice" data-choice data-shift="cena" data-value="2100" data-label="21:00">21:00</button>
+                <button type="button" class="wchoice" data-choice data-shift="cena" data-value="2130" data-label="21:30">21:30</button>
+                <button type="button" class="wchoice" data-choice data-shift="cena" data-value="2200" data-label="22:00">22:00</button>
+              </div>
+              <p class="werror" data-werror role="alert"></p>
+              <div class="wnav"><button class="btn btn-ghost" type="button" data-wback>Atrás</button><button class="btn" type="button" data-wnext>Ver la reserva</button></div>
+            </section>
+            <div class="wdone" data-wdone hidden>
+              <h3>Mesa de ejemplo</h3>
+              <p data-wsummary></p>
+              <p>No se ha enviado a ningún bar. Puede repetirla.</p>
+              <button class="btn" type="button" data-wreset>Otra reserva</button>
             </div>
-            <p class="ok" data-demo-ok hidden>Reserva de ejemplo anotada en esta página. No se ha enviado a ningún establecimiento.</p>
-          </form>
+          </div>
         </div>
         <div data-reveal>
           <h2>Horario</h2>
